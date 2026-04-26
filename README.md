@@ -1,4 +1,4 @@
-# Mission Control - Rastreamento de Radiossondas 🛰️
+# Mission Control - Rastreamento de Radiossondas
 
 ## 1. Objetivo do Projeto
 
