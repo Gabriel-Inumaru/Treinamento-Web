@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mission Control - Rastreamento de Sonda</title>
+
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="dashboard-header">
+      <h1>Controle de Missão</h1>
+      <div class="upload-section">
+        <label for="file-upload">Carregar Telemetria (JSON):</label>
+        <input type="file" id="file-upload" accept=".json" />
+      </div>
+    </header>
+
+    <main>
+      <div id="map"></div>
+    </main>
+
+    <aside id="info-panel">
+      <h2>Telemetria em Tempo Real</h2>
+      <ul>
+        <li>Latitude: <span id="lat-val">-</span></li>
+        <li>Longitude: <span id="lng-val">-</span></li>
+        <li>Altitude: <span id="alt-val">-</span></li>
+        <li>Velocidade H: <span id="vel-val">-</span></li>
+      </ul>
+    </aside>
+
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>
