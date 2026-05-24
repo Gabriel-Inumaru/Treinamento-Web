@@ -11,7 +11,7 @@ let animationInterval = null;
 
 const fileInput = document.getElementById("file-upload");
 
-// 3. Escutador de Upload
+// 3. Listener de Upload
 fileInput.addEventListener("change", function (e) {
   const file = e.target.files[0];
   if (!file) return;
@@ -63,14 +63,14 @@ function processarEAnimar(dados) {
     // Opcional: Centraliza o mapa no ponto atual durante a animação
     // map.panTo(coordenadas);
 
-    // ATUALIZAÇÃO DA TELEMETRIA (O que não estava funcionando)
+    // ATUALIZAÇÃO DA TELEMETRIA
     atualizarInterface(ponto);
 
     i++;
   }, 100); // Velocidade da animação (100ms)
 }
 
-// 5. Função de Interface - Verifique se os IDs no HTML são EXATAMENTE esses
+// 5. Função de Interface - Verifique os IDs no HTML
 function atualizarInterface(d) {
   const latEl = document.getElementById("lat-val");
   const lngEl = document.getElementById("lng-val");
